@@ -1,0 +1,35 @@
+{
+  "info": {
+    "name": "Flybookin",
+    "icon": "https://raw.githubusercontent.com/flybookin-info/profile/refs/heads/main/icon/v1/info.png",
+    "email": "flybookin.info@gmail.com"
+  },
+  "organizations": [
+    {
+      "name": "Flybookin Education",
+      "icon": "https://raw.githubusercontent.com/flybookin-info/profile/refs/heads/main/icon/v1/education.png",
+      "email": "flybookin.education@gamil.com"
+    },
+    {
+      "name": "Flybookin Green",
+      "icon": "https://raw.githubusercontent.com/flybookin-info/profile/refs/heads/main/icon/v1/green.png",
+      "email": "flybookin.green@gamil.com"
+    },
+    {
+      "name": "Flybookin Literature",
+      "icon": "https://raw.githubusercontent.com/flybookin-info/profile/refs/heads/main/icon/v1/literature.png",
+      "email": "flybookin.literature"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Flybookin Profile",
+      "photo": null,
+      "state": "progressing",
+      "github": null,
+      "info": "The public face of Flybookin: one page that reads this file and renders every organization and project from it. Adding an entry to the data is the entire publishing workflow.",
+      "organization": "Flybookin",
+      "README": "<h3>What this project is</h3>\n<p>The public profile for Flybookin and the organizations under it. The page carries no content of its own: the name, the icons, the contacts and every project are read from a single JSON file at runtime, so updating the profile means updating the data, not the code.</p>\n<h3>How it works</h3>\n<ol>\n<li>The page fetches whatever URL sits in <code>JSON_FILE_URL</code>, the first line of the script.</li>\n<li>Organizations and projects are rendered from that response. Counts, filters and state labels are all derived, never hard-coded.</li>\n<li>Each project entry renders its own <code>README</code> field as HTML inside the reader panel.</li>\n</ol>\n<h3>Fields</h3>\n<table>\n<colgroup><col style=\"width:30%\"><col style=\"width:24%\"><col style=\"width:46%\"></colgroup>\n<thead><tr><th>Field</th><th>Type</th><th>What it does</th></tr></thead>\n<tbody>\n<tr><td><code>info.name</code></td><td>string</td><td>Wordmark, page title, and the default organization of new projects</td></tr>\n<tr><td><code>info.icon</code></td><td>string</td><td>Raw image URL for the mark on the profile plate</td></tr>\n<tr><td><code>info.email</code></td><td>string</td><td>Primary contact in the hero and the footer</td></tr>\n<tr><td><code>organizations[].name</code></td><td>string</td><td>Organization name</td></tr>\n<tr><td><code>organizations[].icon</code></td><td>string</td><td>Raw image URL shown on the organization card</td></tr>\n<tr><td><code>organizations[].email</code></td><td>string / null</td><td>Contact address; a value without a domain is shown as plain text, not a mail link</td></tr>\n<tr><td><code>projects[].photo</code></td><td>string[] / null</td><td>Raw image URLs; more than one adds a step-through control</td></tr>\n<tr><td><code>projects[].state</code></td><td>planning / progressing / done</td><td>State chip and filter</td></tr>\n<tr><td><code>projects[].github</code></td><td>string / null</td><td>Repository link, hidden when null</td></tr>\n<tr><td><code>projects[].README</code></td><td>string</td><td>Whole HTML text, rendered in the reader panel</td></tr>\n</tbody>\n</table>\n<h3>Adding a project</h3>\n<p>Append one object to <code>projects</code> and reload. Nothing else has to change.</p>\n<pre><code>{\n  \"name\": \"Project name\",\n  \"photo\": null,\n  \"state\": \"planning\",\n  \"github\": null,\n  \"info\": \"One paragraph on what it is.\",\n  \"organization\": \"Flybookin\",\n  \"README\": \"&lt;p&gt;The full write-up, as HTML.&lt;/p&gt;\"\n}</code></pre>\n<h3>Running it</h3>\n<p>Serve the folder over HTTP rather than opening the file directly, so the browser is allowed to fetch the data. Any static host works, including GitHub Pages with the JSON on a raw URL.</p>"
+    }
+  ]
+}
