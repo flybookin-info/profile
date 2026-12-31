@@ -18,14 +18,14 @@
     {
       "name": "Flybookin Literature",
       "icon": "https://raw.githubusercontent.com/flybookin-info/profile/refs/heads/main/icon/v1/literature.png",
-      "email": "flybookin.literature"
+      "email": "flybookin.literature@gmail.com"
     }
   ],
   "projects": [
     {
       "name": "Flybookin Profile",
       "photo": null,
-      "state": "progressing",
+      "state": "done",
       "github": null,
       "info": "The public face of Flybookin: one page that reads this file and renders every organization and project from it. Adding an entry to the data is the entire publishing workflow.",
       "organization": "Flybookin",
