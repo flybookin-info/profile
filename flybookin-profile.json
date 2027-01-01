@@ -19,6 +19,11 @@
       "name": "Flybookin Literature",
       "icon": "https://raw.githubusercontent.com/flybookin-info/profile/refs/heads/main/icon/v1/literature.png",
       "email": "flybookin.literature@gmail.com"
+    },
+    {
+      "name": "Flybookin Coding",
+      "icon": "https://github.com/flybookin-info/profile/blob/main/icon/v1/coding.png?raw=true",
+      "email": "flybookin.coding@gmail.com"
     }
   ],
   "projects": [
